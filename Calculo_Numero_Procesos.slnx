@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Calculo_Numero_Procesos/Calculo_Numero_Procesos.vcxproj" />
+</Solution>
